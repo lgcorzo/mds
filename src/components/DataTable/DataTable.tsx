@@ -15,8 +15,8 @@
 // along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 import React, { FC, Fragment, useState } from "react";
+import { AutoSizer } from "react-virtualized-auto-sizer";
 import {
-  AutoSizer,
   Column,
   InfiniteLoader,
   SortDirectionType,
@@ -465,6 +465,7 @@ const DataTable: FC<DataTableProps> = ({
                       sort={tableSort}
                       sortBy={tableSortBy}
                       sortDirection={tableSortDirection}
+                      // @ts-ignore - react-virtualized v10 TableProps omits scrollToIndex
                       scrollToIndex={
                         autoScrollToBottom ? sortedRecords.length - 1 : -1
                       }

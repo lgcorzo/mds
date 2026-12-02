@@ -8891,6 +8891,7 @@ __metadata:
     react-calendar: "npm:^6.0.1"
     react-dom: "npm:^19.3.1"
     react-virtualized: "npm:^10.0.1"
+    react-virtualized-auto-sizer: "npm:^2.0.4"
     remark-gfm: "npm:^4.0.1"
     rollup: "npm:^4.65.1"
     rollup-plugin-copy: "npm:^3.5.0"
@@ -10357,6 +10358,16 @@ __metadata:
   version: 17.0.2
   resolution: "react-is@npm:17.0.2"
   checksum: 10c0/2bdb6b93fbb1820b024b496042cce405c57e2f85e777c9aabd55f9b26d145408f9f74f5934676ffdc46f3dcff656d78413a6e43968e7b3f92eea35b3052e9053
+  languageName: node
+  linkType: hard
+
+"react-virtualized-auto-sizer@npm:^2.0.4":
+  version: 2.0.4
+  resolution: "react-virtualized-auto-sizer@npm:2.0.4"
+  peerDependencies:
+    react: ^18.0.0 || ^19.0.0
+    react-dom: ^18.0.0 || ^19.0.0
+  checksum: 10c0/ad6b2e416914268e3da9c1007c87bf899d218874758dc75983941536a5757ca21162bb9c30d898e5d1838fa82f81da35ccde4d17e6f94d83dc7c08716c7ce7fb
   languageName: node
   linkType: hard
 
