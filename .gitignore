@@ -20,3 +20,6 @@ yarn-error.log*
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+.code-review-graph/
+graphify-out/
+*.log
