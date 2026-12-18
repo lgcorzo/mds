@@ -4777,13 +4777,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react-virtualized@npm:^9.22.2":
-  version: 9.22.2
-  resolution: "@types/react-virtualized@npm:9.22.2"
+"@types/react-virtualized@npm:^9.22.4":
+  version: 9.22.4
+  resolution: "@types/react-virtualized@npm:9.22.4"
   dependencies:
     "@types/prop-types": "npm:*"
     "@types/react": "npm:*"
-  checksum: 10c0/e46ae29ef3187d15c1a6693694e2612da0b6a7f259b12f86b58d150df02e5ca8bb4776cbe6059af5e0e6e48584e5fa10465e951662a3f74e47663a742f4d4d5d
+  checksum: 10c0/71ec1fb89d6a02724104cbf022102052f3ad21b582b61cc20ad11ab0b3b539aebe17a7272382c1a144731cf715aaa64e419156b76d9d6798e79bd992288df491
   languageName: node
   linkType: hard
 
@@ -8845,7 +8845,7 @@ __metadata:
     "@types/luxon": "npm:^3.7.6"
     "@types/react": "npm:19.0.10"
     "@types/react-dom": "npm:^19.3.0"
-    "@types/react-virtualized": "npm:^9.22.2"
+    "@types/react-virtualized": "npm:^9.22.4"
     "@types/styled-components": "npm:^5.1.36"
     "@uiw/react-textarea-code-editor": "npm:^3.1.3"
     babel-loader: "npm:^10.1.1"
