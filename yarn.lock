@@ -3947,18 +3947,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/addon-interactions@npm:8.6.19":
-  version: 8.6.19
-  resolution: "@storybook/addon-interactions@npm:8.6.19"
+"@storybook/addon-interactions@npm:8.6.20":
+  version: 8.6.20
+  resolution: "@storybook/addon-interactions@npm:8.6.20"
   dependencies:
     "@storybook/global": "npm:^5.0.0"
-    "@storybook/instrumenter": "npm:8.6.19"
-    "@storybook/test": "npm:8.6.19"
+    "@storybook/instrumenter": "npm:8.6.20"
+    "@storybook/test": "npm:8.6.20"
     polished: "npm:^4.2.2"
     ts-dedent: "npm:^2.2.0"
   peerDependencies:
-    storybook: ^8.6.19
-  checksum: 10c0/1d3a8aa1d8f6ba05e1ff6a79fff5f6d27cea4b148828da377e85ea8c960c6a2ff7cc5a8c394834cba9e7dd6d073bcb40498645c05277098a6c6f597d751b66b9
+    storybook: ^8.6.20
+  checksum: 10c0/a155036977dc93d15dd3aa1dc64c85b8b32b8502885c36d64e3bbc55b13763a7d4b1dd1a1c028d6af48d5f54b6bb2460067d0895ffd81d254247bf5cdbc39678
   languageName: node
   linkType: hard
 
@@ -4160,6 +4160,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@storybook/instrumenter@npm:8.6.20":
+  version: 8.6.20
+  resolution: "@storybook/instrumenter@npm:8.6.20"
+  dependencies:
+    "@storybook/global": "npm:^5.0.0"
+    "@vitest/utils": "npm:^2.1.1"
+  peerDependencies:
+    storybook: ^8.6.20
+  checksum: 10c0/df9d3e27708ad313236ee3c9a21846eb1eef92008bc440971d191b934896fc16d4c1b75eca6a15d2f807a2044d2ac10e4ba4495d5c9b64ef4c4a47a09eae3e81
+  languageName: node
+  linkType: hard
+
 "@storybook/manager-api@npm:8.6.19":
   version: 8.6.19
   resolution: "@storybook/manager-api@npm:8.6.19"
@@ -4333,6 +4345,23 @@ __metadata:
   peerDependencies:
     storybook: ^8.6.19
   checksum: 10c0/2257fc202eafc779e3301587af908b5cdeed15a65824be5ccfb6468597e7a2a37138a647e66c16e2f290a07b296cb669d94b292103c0a44280a0345b1687c87f
+  languageName: node
+  linkType: hard
+
+"@storybook/test@npm:8.6.20":
+  version: 8.6.20
+  resolution: "@storybook/test@npm:8.6.20"
+  dependencies:
+    "@storybook/global": "npm:^5.0.0"
+    "@storybook/instrumenter": "npm:8.6.20"
+    "@testing-library/dom": "npm:10.4.0"
+    "@testing-library/jest-dom": "npm:6.5.0"
+    "@testing-library/user-event": "npm:14.5.2"
+    "@vitest/expect": "npm:2.0.5"
+    "@vitest/spy": "npm:2.0.5"
+  peerDependencies:
+    storybook: ^8.6.20
+  checksum: 10c0/93ad92bce07b44e6519b181610aae216a439a283a0439bf20b658766a755dbe5ae2b86af23cfc5950591c65bc7bf6fdd24b525f7273ef0ef56bafd001dfe5154
   languageName: node
   linkType: hard
 
@@ -8652,7 +8681,7 @@ __metadata:
     "@rollup/plugin-typescript": "npm:^12.3.1"
     "@storybook/addon-actions": "npm:9.0.8"
     "@storybook/addon-essentials": "npm:8.6.19"
-    "@storybook/addon-interactions": "npm:8.6.19"
+    "@storybook/addon-interactions": "npm:8.6.20"
     "@storybook/addon-links": "npm:10.6.9"
     "@storybook/addon-webpack5-compiler-babel": "npm:^4.0.1"
     "@storybook/react": "npm:8.6.19"
