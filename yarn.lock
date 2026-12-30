@@ -4040,15 +4040,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/components@npm:8.6.19":
-  version: 8.6.19
-  resolution: "@storybook/components@npm:8.6.19"
-  peerDependencies:
-    storybook: ^8.2.0 || ^8.3.0-0 || ^8.4.0-0 || ^8.5.0-0 || ^8.6.0-0
-  checksum: 10c0/fc3434207cc2e4cc00051b76441a3005a9b258a5d82b147e2e4e4d175e97e6e87d327409e9c426b9d9c55e2f0a07ba1fdc0e62fb8e3b1ee3a0519bbfe5efe6ac
-  languageName: node
-  linkType: hard
-
 "@storybook/core-webpack@npm:10.6.9":
   version: 10.6.9
   resolution: "@storybook/core-webpack@npm:10.6.9"
@@ -4130,15 +4121,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/manager-api@npm:8.6.19":
-  version: 8.6.19
-  resolution: "@storybook/manager-api@npm:8.6.19"
-  peerDependencies:
-    storybook: ^8.2.0 || ^8.3.0-0 || ^8.4.0-0 || ^8.5.0-0 || ^8.6.0-0
-  checksum: 10c0/40e957a9a20a9f920f17bf505c5a6fa73f36a262318c78ca52d99362052714b900598d14dc64ce4f5efe615e2f1fa4570b64c73dbe83372128c572e9a17d0b89
-  languageName: node
-  linkType: hard
-
 "@storybook/preset-react-webpack@npm:10.6.9":
   version: 10.6.9
   resolution: "@storybook/preset-react-webpack@npm:10.6.9"
@@ -4160,15 +4142,6 @@ __metadata:
     typescript:
       optional: true
   checksum: 10c0/a0bb16d397e7a9d398b2c97ad74f688ecc35479af77f8da6594fb83a1ea039463bffad69db75789002cf495e9e84bde72529af5cd8ffab97143d94d7d8919044
-  languageName: node
-  linkType: hard
-
-"@storybook/preview-api@npm:8.6.19":
-  version: 8.6.19
-  resolution: "@storybook/preview-api@npm:8.6.19"
-  peerDependencies:
-    storybook: ^8.2.0 || ^8.3.0-0 || ^8.4.0-0 || ^8.5.0-0 || ^8.6.0-0
-  checksum: 10c0/98eec8a9cd561b290941b83b0005128e8bb0adf2b71264d978d1480b7dbf49691400f2dd50c005a8384d06f87b34ead14e38f70bade058648bf19ecc9ba0566b
   languageName: node
   linkType: hard
 
@@ -4264,28 +4237,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/react@npm:8.6.19":
-  version: 8.6.19
-  resolution: "@storybook/react@npm:8.6.19"
-  dependencies:
-    "@storybook/components": "npm:8.6.19"
-    "@storybook/global": "npm:^5.0.0"
-    "@storybook/manager-api": "npm:8.6.19"
-    "@storybook/preview-api": "npm:8.6.19"
-    "@storybook/react-dom-shim": "npm:8.6.19"
-    "@storybook/theming": "npm:8.6.19"
+"@storybook/react@npm:11.1.0":
+  version: 11.1.0
+  resolution: "@storybook/react@npm:11.1.0"
   peerDependencies:
-    "@storybook/test": 8.6.19
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-beta
-    react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-beta
-    storybook: ^8.6.19
-    typescript: ">= 4.2.x"
+    "@types/react": ^18.0.0 || ^19.0.0
+    "@types/react-dom": ^18.0.0 || ^19.0.0
+    react: ^18.0.0 || ^19.0.0
+    react-docgen: ^8.0.2
+    react-docgen-typescript: ^2.2.2
+    react-dom: ^18.0.0 || ^19.0.0
+    storybook: ^11.1.0
+    typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
   peerDependenciesMeta:
-    "@storybook/test":
+    "@types/react":
       optional: true
-    typescript:
+    "@types/react-dom":
       optional: true
-  checksum: 10c0/fe96062accb61c8d9cdd802e3444562de4f5f3370ca9921233408bb1bb8993a94159d9f3bef9f174047db4a1cbc5f8697c9d8ab0567c8259192e1fa783965697
+    react-docgen:
+      optional: true
+    react-docgen-typescript:
+      optional: true
+  checksum: 10c0/79595529d5cb4bec512d7b0558fffddd52761a3eb7c3caf4c53302c0dfd99772a7b30bda41269496a20c8439118a72b4a6832583bb29174ebe95956f759d6334
   languageName: node
   linkType: hard
 
@@ -4320,15 +4293,6 @@ __metadata:
   peerDependencies:
     storybook: ^8.6.20
   checksum: 10c0/93ad92bce07b44e6519b181610aae216a439a283a0439bf20b658766a755dbe5ae2b86af23cfc5950591c65bc7bf6fdd24b525f7273ef0ef56bafd001dfe5154
-  languageName: node
-  linkType: hard
-
-"@storybook/theming@npm:8.6.19":
-  version: 8.6.19
-  resolution: "@storybook/theming@npm:8.6.19"
-  peerDependencies:
-    storybook: ^8.2.0 || ^8.3.0-0 || ^8.4.0-0 || ^8.5.0-0 || ^8.6.0-0
-  checksum: 10c0/97831821ffbb7c044e30fc14b87afcc97f4df51952fe204cfbfd79c3ca947da8139a5fba6d800119a0f3c93049ecf86343bb5f679af656429958eaf90e092122
   languageName: node
   linkType: hard
 
@@ -8651,7 +8615,7 @@ __metadata:
     "@storybook/addon-interactions": "npm:8.6.20"
     "@storybook/addon-links": "npm:10.6.9"
     "@storybook/addon-webpack5-compiler-babel": "npm:^4.0.1"
-    "@storybook/react": "npm:8.6.19"
+    "@storybook/react": "npm:11.1.0"
     "@storybook/react-webpack5": "npm:10.6.9"
     "@storybook/test": "npm:8.6.19"
     "@testing-library/dom": "npm:^10.4.0"
