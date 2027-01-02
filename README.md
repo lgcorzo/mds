@@ -14,7 +14,7 @@ Maintained fork of [minio/mds](https://github.com/minio/mds). It applies securit
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Sovereign mirror of MinIO Design System (MDS) powering unified, responsive UI components for Dark Gravity's storage consoles.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Sovereign mirror of MinIO Design System (MDS) powering unified, responsive UI components for Dark Gravity's storage consoles.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity enforces **semantic mirroring and sovereign forks** to guarantee total independence from commercial vendors.
