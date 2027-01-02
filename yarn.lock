@@ -3944,17 +3944,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/react-dom-shim@npm:8.6.19":
-  version: 8.6.19
-  resolution: "@storybook/react-dom-shim@npm:8.6.19"
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-beta
-    react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-beta
-    storybook: ^8.6.19
-  checksum: 10c0/be7a013026dbec49770b95ac2129a32a31c5592236dc5e64c2d3241fc27a7a46fe304f30658057777acab572893cac66faa66d130c42e320e1bc8eb9a6e34b54
-  languageName: node
-  linkType: hard
-
 "@storybook/react-dom-shim@npm:8.6.20":
   version: 8.6.20
   resolution: "@storybook/react-dom-shim@npm:8.6.20"
@@ -11664,8 +11653,8 @@ __metadata:
   linkType: hard
 
 "ws@npm:^8.18.0":
-  version: 8.23.0
-  resolution: "ws@npm:8.23.0"
+  version: 8.23.4
+  resolution: "ws@npm:8.23.4"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ">=5.0.2"
@@ -11674,7 +11663,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 10c0/1de9b70701c03cdb1b22abd17a1488dc6d22b4dc36a8c32b173d955356ea3634e78aea8ec734a78201dbb34f5a402d9603df32ef267bd477228cd54ae158e2f8
+  checksum: 10c0/81233c045521475503b5d7a36d60103bdafbdbb9640ef2c6413e1f11002cc0c88271ddfe0a0df1370e4d8d2021cffeaf25bab16c01eb4b7946f1b1ab0f31b836
   languageName: node
   linkType: hard
 
