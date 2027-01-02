@@ -3944,17 +3944,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/react-dom-shim@npm:8.6.19":
-  version: 8.6.19
-  resolution: "@storybook/react-dom-shim@npm:8.6.19"
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-beta
-    react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-beta
-    storybook: ^8.6.19
-  checksum: 10c0/be7a013026dbec49770b95ac2129a32a31c5592236dc5e64c2d3241fc27a7a46fe304f30658057777acab572893cac66faa66d130c42e320e1bc8eb9a6e34b54
-  languageName: node
-  linkType: hard
-
 "@storybook/react-dom-shim@npm:8.6.20":
   version: 8.6.20
   resolution: "@storybook/react-dom-shim@npm:8.6.20"
